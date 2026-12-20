@@ -45,3 +45,7 @@ flowchart LR
 5. Extend the example into independently developed services with persistence, API contracts, integration tests and CI.
 
 See the [author's professional profile](https://github.com/nahmad007) and [LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/).
+
+## Author
+
+Nadeem Ahmad — IBM Sterling OMS, Java and commerce engineering professional. [Professional website](https://nahmad007.github.io/) | [GitHub profile](https://github.com/nahmad007) | [LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/)
