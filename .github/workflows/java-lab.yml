@@ -1,0 +1,29 @@
+name: Java reservation lab
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'labs/inventory-reservation/**'
+      - '.github/workflows/java-lab.yml'
+  pull_request:
+    paths:
+      - 'labs/inventory-reservation/**'
+      - '.github/workflows/java-lab.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  self-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Run inventory reservation invariants
+        working-directory: labs/inventory-reservation
+        run: java InventoryReservationLab.java
